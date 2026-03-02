@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hawi Teferi · creative technologist</title>
+  <!-- 完全不同的字体组合: Clash Display + Sora (现代几何感) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap" rel="stylesheet">
+  <!-- Font awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+  <!-- 极简横向导航条 - 无背景玻璃效果 -->
+  <nav class="navbar">
+    <div class="nav-content">
+      <a href="#home" class="nav-logo">hawi<span>teferi</span></a>
+      <div class="nav-links">
+        <a href="#home">_home</a>
+        <a href="#about">_about</a>
+        <a href="#services">_services</a>
+        <a href="#skills">_skills</a>
+        <a href="#contact">_contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="switch theme">
+          <i class="fas fa-circle-half-stroke"></i>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 移动菜单 - 全屏覆盖 -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-content">
+      <a href="#home" class="mobile-link">_home</a>
+      <a href="#about" class="mobile-link">_about</a>
+      <a href="#services" class="mobile-link">_services</a>
+      <a href="#skills" class="mobile-link">_skills</a>
+      <a href="#contact" class="mobile-link">_contact</a>
+    </div>
+  </div>
+
+  <!-- 英雄区域 - 完全不同的布局: 文字在左，数字网格在右 -->
+  <section id="home" class="hero">
+    <div class="hero-layout">
+      <div class="hero-main">
+        <div class="hero-tagline">// emerging creative</div>
+        <h1 class="hero-title">
+          <span class="title-line">Hawi</span>
+          <span class="title-line">Teferi</span>
+        </h1>
+        <div class="hero-role">
+          <span class="role-item">html/css</span>
+          <span class="role-dot">·</span>
+          <span class="role-item">visual design</span>
+          <span class="role-dot">·</span>
+          <span class="role-item">content creator</span>
+        </div>
+        <p class="hero-description">I'm a 17-year-old creative technologist from Ethiopia with a passion for building beautiful digital experiences. I believe that technology and creativity can come together to tell compelling stories and solve real problems.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">start a project</a>
+          <a href="#about" class="btn btn-link">discover my story <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="hero-grid">
+        <div class="grid-item grid-item-1">
+          <span class="grid-number">2+</span>
+          <span class="grid-label">projects<br>completed</span>
+        </div>
+        <div class="grid-item grid-item-2">
+          <span class="grid-number">3</span>
+          <span class="grid-label">core<br>skills</span>
+        </div>
+        <div class="grid-item grid-item-3">
+          <span class="grid-number">∞</span>
+          <span class="grid-label">creative<br>energy</span>
+        </div>
+        <div class="grid-item grid-item-4">
+          <span class="grid-number">24/7</span>
+          <span class="grid-label">curious<br>mind</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>scroll down</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- about section - 完全不同的故事卡片布局 -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-sub">// who i am</span>
+        <h2 class="section-title">crafting a creative<br>path forward</h2>
+      </div>
+      <div class="about-story">
+        <div class="story-block story-block-main">
+          <p class="story-lead">My name is Hawi Teferi, and I'm a 11th grade student with a deep curiosity for how things work—especially on the internet.</p>
+          <p class="story-text">It all started when I was 13, watching YouTube videos about website design and thinking, "I want to do that." I taught myself HTML and CSS through free resources, and soon discovered that I loved not just coding, but also the visual side—editing images, creating content, and making things look beautiful.</p>
+          <p class="story-text">Today, I'm balancing school with my creative journey. I help local small businesses with their social media content, build small websites for practice, and constantly push myself to learn more. My dream is to study computer science and eventually work at the intersection of technology and visual storytelling.</p>
+        </div>
+        <div class="story-block story-block-side">
+          <div class="side-item">
+            <i class="fas fa-compass"></i>
+            <div>
+              <h4>currently exploring</h4>
+              <p>JavaScript interactivity, content strategy, and branding</p>
+            </div>
+          </div>
+          <div class="side-item">
+            <i class="fas fa-heart"></i>
+            <div>
+              <h4>passionate about</h4>
+              <p>Clean design, storytelling, and learning by doing</p>
+            </div>
+          </div>
+          <div class="side-item">
+            <i class="fas fa-music"></i>
+            <div>
+              <h4>creative fuel</h4>
+              <p>Lofi beats, nature walks, and Ethiopian coffee ☕</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- services section - 水平卡片布局 -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-sub">// what i do</span>
+        <h2 class="section-title">creative & technical<br>services</h2>
+      </div>
+      <div class="services-row">
+        <div class="service-card">
+          <div class="card-number">01</div>
+          <i class="fab fa-html5 service-icon" style="color: #e34f26"></i>
+          <h3>HTML & CSS</h3>
+          <p>Building responsive, well-structured websites from scratch. I write clean, semantic code that works across all devices and browsers.</p>
+          <div class="card-features">
+            <span>responsive</span>
+            <span>semantic</span>
+            <span>modern</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="card-number">02</div>
+          <i class="fas fa-palette service-icon" style="color: #9b59b6"></i>
+          <h3>visual image editing</h3>
+          <p>Photo retouching, color correction, social media graphics, and creative compositions using Canva and basic Photoshop.</p>
+          <div class="card-features">
+            <span>retouching</span>
+            <span>graphics</span>
+            <span>branding</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="card-number">03</div>
+          <i class="fas fa-video service-icon" style="color: #e67e22"></i>
+          <h3>content creating</h3>
+          <p>Social media content, short videos, captions, and visual storytelling. I help brands and individuals express their voice online.</p>
+          <div class="card-features">
+            <span>social media</span>
+            <span>captions</span>
+            <span>storytelling</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- skills section - 圆形技能展示 + 技能标签 -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-sub">// my toolkit</span>
+        <h2 class="section-title">skills & abilities</h2>
+      </div>
+      <div class="skills-display">
+        <div class="skills-circles">
+          <div class="circle-item">
+            <div class="circle-progress" data-percent="85">
+              <svg width="120" height="120" viewBox="0 0 120 120">
+                <circle class="circle-bg" cx="60" cy="60" r="54" fill="none" stroke="#e0e0e0" stroke-width="6"/>
+                <circle class="circle-fill" cx="60" cy="60" r="54" fill="none" stroke="#e34f26" stroke-width="6" stroke-dasharray="339.3" stroke-dashoffset="339.3" stroke-linecap="round"/>
+              </svg>
+              <span class="circle-percent">85%</span>
+            </div>
+            <span class="circle-label">HTML</span>
+          </div>
+          <div class="circle-item">
+            <div class="circle-progress" data-percent="78">
+              <svg width="120" height="120" viewBox="0 0 120 120">
+                <circle class="circle-bg" cx="60" cy="60" r="54" fill="none" stroke="#e0e0e0" stroke-width="6"/>
+                <circle class="circle-fill" cx="60" cy="60" r="54" fill="none" stroke="#3498db" stroke-width="6" stroke-dasharray="339.3" stroke-dashoffset="339.3" stroke-linecap="round"/>
+              </svg>
+              <span class="circle-percent">78%</span>
+            </div>
+            <span class="circle-label">CSS</span>
+          </div>
+          <div class="circle-item">
+            <div class="circle-progress" data-percent="82">
+              <svg width="120" height="120" viewBox="0 0 120 120">
+                <circle class="circle-bg" cx="60" cy="60" r="54" fill="none" stroke="#e0e0e0" stroke-width="6"/>
+                <circle class="circle-fill" cx="60" cy="60" r="54" fill="none" stroke="#9b59b6" stroke-width="6" stroke-dasharray="339.3" stroke-dashoffset="339.3" stroke-linecap="round"/>
+              </svg>
+              <span class="circle-percent">82%</span>
+            </div>
+            <span class="circle-label">image editing</span>
+          </div>
+          <div class="circle-item">
+            <div class="circle-progress" data-percent="75">
+              <svg width="120" height="120" viewBox="0 0 120 120">
+                <circle class="circle-bg" cx="60" cy="60" r="54" fill="none" stroke="#e0e0e0" stroke-width="6"/>
+                <circle class="circle-fill" cx="60" cy="60" r="54" fill="none" stroke="#e67e22" stroke-width="6" stroke-dasharray="339.3" stroke-dashoffset="339.3" stroke-linecap="round"/>
+              </svg>
+              <span class="circle-percent">75%</span>
+            </div>
+            <span class="circle-label">content creation</span>
+          </div>
+        </div>
+        <div class="skills-cloud">
+          <span class="cloud-tag" style="background: #e34f26">html5</span>
+          <span class="cloud-tag" style="background: #3498db">css3</span>
+          <span class="cloud-tag" style="background: #9b59b6">canva</span>
+          <span class="cloud-tag" style="background: #e67e22">content</span>
+          <span class="cloud-tag" style="background: #2ecc71">responsive</span>
+          <span class="cloud-tag" style="background: #f1c40f">creative</span>
+          <span class="cloud-tag" style="background: #1abc9c">storytelling</span>
+          <span class="cloud-tag" style="background: #e74c3c">design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- contact section - 简约表单 + 联系方式 -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-sub">// let's connect</span>
+        <h2 class="section-title">start a conversation</h2>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info">
+          <p class="contact-message">I'm always excited to hear about new projects, creative ideas, or just to chat about technology and design. Drop me a message and I'll get back to you within 24 hours.</p>
+          <div class="contact-methods">
+            <div class="method">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <span class="method-label">email</span>
+                <span class="method-value">hawiteferi@gmail.com</span>
+              </div>
+            </div>
+            <div class="method">
+              <i class="fas fa-phone-alt"></i>
+              <div>
+                <span class="method-label">phone</span>
+                <span class="method-value">+251 912 345 678</span>
+              </div>
+            </div>
+            <div class="method">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <span class="method-label">based in</span>
+                <span class="method-value">Addis Ababa, Ethiopia</span>
+              </div>
+            </div>
+            <div class="method">
+              <i class="fas fa-globe"></i>
+              <div>
+                <span class="method-label">working</span>
+                <span class="method-value">remote / local</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <input type="text" id="name" placeholder="your name" required>
+          </div>
+          <div class="form-row">
+            <input type="email" id="email" placeholder="email address" required>
+          </div>
+          <div class="form-row">
+            <input type="text" id="subject" placeholder="subject">
+          </div>
+          <div class="form-row">
+            <textarea id="message" rows="5" placeholder="your message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">send message <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    <footer class="footer">
+      <p>© 2026 Hawi Teferi — built with curiosity and Ethiopian coffee ✦</p>
+    </footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
